@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-11-27T09:28:36Z",
+  "generated_at_utc": "2026-12-04T13:29:51Z",
   "detection_policy": {
     "free_if": [
       "id endswith ':free' and all parsed pricing fields are zero"
@@ -10,29 +10,30 @@
       "id endswith ':free' but pricing is missing"
     ]
   },
-  "total_current": 11,
-  "added_count": 0,
-  "removed_count": 1,
+  "total_current": 12,
+  "added_count": 3,
+  "removed_count": 2,
   "free_reason_counts": {
-    "suffix_and_all_zero_pricing": 11
+    "suffix_and_all_zero_pricing": 12
   },
-  "added": [],
-  "removed": [
+  "added": [
     {
-      "id": "dots-studio/dots-3-note-preview:free",
-      "name": "Dots Studio: Dots3-Note Preview (free)",
-      "canonical_slug": "dots-studio/dots-3-note-preview-20260813",
-      "created": 1786680361,
-      "context_length": 512000,
+      "id": "recursive/flint-v1.1:free",
+      "name": "Recursive: Flint 1.1 (free)",
+      "canonical_slug": "recursive/flint-v1.1-20261202",
+      "created": 1796248465,
+      "context_length": 262144,
       "supported_parameters": [
         "include_reasoning",
+        "logprobs",
         "max_tokens",
         "reasoning",
         "response_format",
-        "structured_outputs",
+        "seed",
+        "stop",
         "temperature",
-        "tool_choice",
         "tools",
+        "top_logprobs",
         "top_p"
       ],
       "pricing": {
@@ -40,8 +41,148 @@
         "completion": "0"
       },
       "top_provider": {
-        "context_length": 512000,
-        "max_completion_tokens": 460800,
+        "context_length": 262144,
+        "max_completion_tokens": 235929,
+        "is_moderated": false
+      },
+      "is_free": true,
+      "free_reason": "suffix_and_all_zero_pricing",
+      "pricing_zero_fields": [
+        "completion",
+        "prompt"
+      ],
+      "pricing_non_zero_fields": []
+    },
+    {
+      "id": "scaledown/toolcall:free",
+      "name": "ScaleDown: Toolcall (free)",
+      "canonical_slug": "scaledown/toolcall-20261201",
+      "created": 1796133865,
+      "context_length": 1000000,
+      "supported_parameters": [
+        "tool_choice",
+        "tools"
+      ],
+      "pricing": {
+        "prompt": "0",
+        "completion": "0"
+      },
+      "top_provider": {
+        "context_length": 1000000,
+        "max_completion_tokens": 900000,
+        "is_moderated": false
+      },
+      "is_free": true,
+      "free_reason": "suffix_and_all_zero_pricing",
+      "pricing_zero_fields": [
+        "completion",
+        "prompt"
+      ],
+      "pricing_non_zero_fields": []
+    },
+    {
+      "id": "~recursive/flint-latest:free",
+      "name": "Recursive: Flint Latest (free)",
+      "canonical_slug": "~recursive/flint-latest",
+      "created": 1796252847,
+      "context_length": 262144,
+      "supported_parameters": [
+        "include_reasoning",
+        "logprobs",
+        "max_tokens",
+        "reasoning",
+        "response_format",
+        "seed",
+        "stop",
+        "temperature",
+        "tools",
+        "top_logprobs",
+        "top_p"
+      ],
+      "pricing": {
+        "prompt": "0",
+        "completion": "0"
+      },
+      "top_provider": {
+        "context_length": 262144,
+        "max_completion_tokens": 235929,
+        "is_moderated": false
+      },
+      "is_free": true,
+      "free_reason": "suffix_and_all_zero_pricing",
+      "pricing_zero_fields": [
+        "completion",
+        "prompt"
+      ],
+      "pricing_non_zero_fields": []
+    }
+  ],
+  "removed": [
+    {
+      "id": "inclusionai/ling-3.2-flash:free",
+      "name": "inclusionAI: Ling 3.2 Flash (free)",
+      "canonical_slug": "inclusionai/ling-3.2-flash-20261113",
+      "created": 1794591958,
+      "context_length": 1048576,
+      "supported_parameters": [
+        "frequency_penalty",
+        "include_reasoning",
+        "max_tokens",
+        "presence_penalty",
+        "reasoning",
+        "response_format",
+        "seed",
+        "stop",
+        "structured_outputs",
+        "temperature",
+        "tool_choice",
+        "tools",
+        "top_k",
+        "top_p"
+      ],
+      "pricing": {
+        "prompt": "0",
+        "completion": "0"
+      },
+      "top_provider": {
+        "context_length": 1048576,
+        "max_completion_tokens": 262144,
+        "is_moderated": false
+      },
+      "is_free": true,
+      "free_reason": "suffix_and_all_zero_pricing",
+      "pricing_zero_fields": [
+        "completion",
+        "prompt"
+      ],
+      "pricing_non_zero_fields": []
+    },
+    {
+      "id": "recursive/flint-v1.0:free",
+      "name": "Recursive: Flint (free)",
+      "canonical_slug": "recursive/flint-v1.0-20261021",
+      "created": 1792622765,
+      "context_length": 262144,
+      "supported_parameters": [
+        "include_reasoning",
+        "logprobs",
+        "max_tokens",
+        "reasoning",
+        "response_format",
+        "seed",
+        "stop",
+        "temperature",
+        "tools",
+        "top_logprobs",
+        "top_p"
+      ],
+      "pricing": {
+        "prompt": "0",
+        "completion": "0"
+      },
+      "top_provider": {
+        "context_length": 262144,
+        "max_completion_tokens": 235929,
         "is_moderated": false
       },
       "is_free": true,
@@ -57,13 +198,14 @@
     "baidu/ernie-5.5-flash-preview:free",
     "google/gemma-4-26b-a4b-it:free",
     "google/gemma-4-31b-it:free",
-    "inclusionai/ling-3.2-flash:free",
     "liquid/lfm-3-1.7b:free",
     "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free",
     "nvidia/nemotron-3-ultra-550b-a55b:free",
     "nvidia/nemotron-3.5-lightning:free",
     "nvidia/nemotron-3.5-super-vl:free",
     "particle-ai/particle-1:free",
-    "recursive/flint-v1.0:free"
+    "recursive/flint-v1.1:free",
+    "scaledown/toolcall:free",
+    "~recursive/flint-latest:free"
   ]
 }
