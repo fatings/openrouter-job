@@ -112,44 +112,6 @@
     "pricing_non_zero_fields": []
   },
   {
-    "id": "meta/muse-ember-1.1:free",
-    "name": "Meta: Muse Ember 1.1 (free)",
-    "canonical_slug": "meta/muse-ember-1.1-20261208",
-    "created": 1796741635,
-    "context_length": 1048576,
-    "supported_parameters": [
-      "include_reasoning",
-      "max_tokens",
-      "reasoning",
-      "reasoning_effort",
-      "repetition_penalty",
-      "response_format",
-      "seed",
-      "structured_outputs",
-      "temperature",
-      "tool_choice",
-      "tools",
-      "top_k",
-      "top_p"
-    ],
-    "pricing": {
-      "prompt": "0",
-      "completion": "0"
-    },
-    "top_provider": {
-      "context_length": 1048576,
-      "max_completion_tokens": 524288,
-      "is_moderated": false
-    },
-    "is_free": true,
-    "free_reason": "suffix_and_all_zero_pricing",
-    "pricing_zero_fields": [
-      "completion",
-      "prompt"
-    ],
-    "pricing_non_zero_fields": []
-  },
-  {
     "id": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free",
     "name": "NVIDIA: Nemotron 3 Nano Omni (free)",
     "canonical_slug": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning-20260428",
@@ -321,6 +283,33 @@
     "pricing_non_zero_fields": []
   },
   {
+    "id": "scaledown/toolcall-fast:free",
+    "name": "ScaleDown: Toolcall Fast (free)",
+    "canonical_slug": "scaledown/toolcall-fast-20261215",
+    "created": 1797356898,
+    "context_length": 100000,
+    "supported_parameters": [
+      "tool_choice",
+      "tools"
+    ],
+    "pricing": {
+      "prompt": "0",
+      "completion": "0"
+    },
+    "top_provider": {
+      "context_length": 100000,
+      "max_completion_tokens": 90000,
+      "is_moderated": false
+    },
+    "is_free": true,
+    "free_reason": "suffix_and_all_zero_pricing",
+    "pricing_zero_fields": [
+      "completion",
+      "prompt"
+    ],
+    "pricing_non_zero_fields": []
+  },
+  {
     "id": "scaledown/toolcall:free",
     "name": "ScaleDown: Toolcall (free)",
     "canonical_slug": "scaledown/toolcall-20261201",
@@ -337,6 +326,48 @@
     "top_provider": {
       "context_length": 1000000,
       "max_completion_tokens": 900000,
+      "is_moderated": false
+    },
+    "is_free": true,
+    "free_reason": "suffix_and_all_zero_pricing",
+    "pricing_zero_fields": [
+      "completion",
+      "prompt"
+    ],
+    "pricing_non_zero_fields": []
+  },
+  {
+    "id": "z-ai/glm-5.3:free",
+    "name": "Z.ai: GLM 5.3 (free)",
+    "canonical_slug": "z-ai/glm-5.3-20260816",
+    "created": 1787086655,
+    "context_length": 1048576,
+    "supported_parameters": [
+      "frequency_penalty",
+      "include_reasoning",
+      "max_tokens",
+      "min_p",
+      "presence_penalty",
+      "reasoning",
+      "reasoning_effort",
+      "repetition_penalty",
+      "response_format",
+      "seed",
+      "stop",
+      "structured_outputs",
+      "temperature",
+      "tool_choice",
+      "tools",
+      "top_k",
+      "top_p"
+    ],
+    "pricing": {
+      "prompt": "0",
+      "completion": "0"
+    },
+    "top_provider": {
+      "context_length": 1048576,
+      "max_completion_tokens": 943718,
       "is_moderated": false
     },
     "is_free": true,
@@ -373,6 +404,48 @@
     "top_provider": {
       "context_length": 262144,
       "max_completion_tokens": 235929,
+      "is_moderated": false
+    },
+    "is_free": true,
+    "free_reason": "suffix_and_all_zero_pricing",
+    "pricing_zero_fields": [
+      "completion",
+      "prompt"
+    ],
+    "pricing_non_zero_fields": []
+  },
+  {
+    "id": "~z-ai/glm-latest:free",
+    "name": "Z.ai: GLM Latest (free)",
+    "canonical_slug": "~z-ai/glm-latest",
+    "created": 1787151053,
+    "context_length": 1048576,
+    "supported_parameters": [
+      "frequency_penalty",
+      "include_reasoning",
+      "max_tokens",
+      "min_p",
+      "presence_penalty",
+      "reasoning",
+      "reasoning_effort",
+      "repetition_penalty",
+      "response_format",
+      "seed",
+      "stop",
+      "structured_outputs",
+      "temperature",
+      "tool_choice",
+      "tools",
+      "top_k",
+      "top_p"
+    ],
+    "pricing": {
+      "prompt": "0",
+      "completion": "0"
+    },
+    "top_provider": {
+      "context_length": 1048576,
+      "max_completion_tokens": 943718,
       "is_moderated": false
     },
     "is_free": true,
